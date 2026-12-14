@@ -18,6 +18,4 @@ Use Python 3.11 or later. Install the dependencies from the repository root.
 python -m pip install -r main_experiment/requirements.txt
 ```
 
-The [experiment reproduction guide](Cervix_RL_Experiment_Reproduction_Guide.docx) provides commands for cohort generation, policy training, evaluation, and robustness analysis. To reproduce the reported runs, obtain the original configuration and cohort CSVs separately. Evaluation of pretrained policies also requires the corresponding checkpoints and saved population prior.
-
-The code is intended for simulation research.
+The [experiment reproduction guide](Cervix_RL_Experiment_Reproduction_Guide.docx) provides commands for cohort generation, policy training, evaluation, and robustness analysis. To reproduce the reported runs, obtain the original configuration and cohort CSVs separately. 
